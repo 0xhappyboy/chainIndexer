@@ -1,0 +1,8 @@
+[package]
+name = "chainIndexer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+diesel = "2.3.4"
+sqlx = "0.8.6"
